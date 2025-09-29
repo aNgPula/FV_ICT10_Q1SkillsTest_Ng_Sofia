@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2024.1.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2024.1.1/core.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+    <title>Yumpino</title>
+
+<style>
+	body{
+     background-color: hsl(40, 100%, 92%); 
+     font-family: 'Gill Sans';
+	 font-size: 30px;
+     margin-top: 30px;
+     margin-bottom: 30px;}
+
+ 	#FOP{
+        width:700px;
+		padding: 30px;
+		margin: auto;
+		background-color: rgb(196, 151, 130);
+		box-shadow: 5px 6px 20px rgb(196, 151, 130);
+		color: antiquewhite;
+        justify-content: center;
+        margin-bottom: 70px;
+        margin-top: 70px;
+        }
+</style>
+</head>
+<body>
+
+<div id="FOP">
+<h1> Food Ordering Place</h1>
+<br>
+
+<ul>
+	<li>
+	<input type="checkbox" id="LB" Value="400">
+	<label for="LB">Lechon Belly - ₱400.00</label>
+	</li>
+
+	<li>
+	<input type="checkbox" id="CB" Value="200">
+	<label for="CB">Chicken Barbeque - ₱200.00</label>
+	</li>
+
+	<li>
+	<input type="checkbox" id="BC" Value="350">
+	<label for="BC">Beef Caldereta - ₱350.00</label>
+	</li>
+
+	<li>
+	<input type="checkbox" id="L" Value="150">
+	<label for="L">Lumpia - ₱150.00</label>
+	</li>
+
+	<li>
+	<input type="checkbox" id="LF" Value="75">
+	<label for="LF">Leche Flan - ₱75.00</label>
+	</li>
+
+	<li>
+	<input type="checkbox" id="GMS" Value="90">
+	<label for="GMS">Green Mango Shake - ₱90.00</label>
+	</li>
+	</ul>
+<br><br>
+
+<h3>Account forum</h3>
+<br>
+<h4>Name:</h4>
+<input type="text" id="name" placeholder="Enter name here!">
+<br>
+<h4>Address:</h4>
+<input type="text" id="address" placeholder="Enter address here!">
+<br>
+<h4>Contact Info:</h4>
+<input type="text" id="contact" placeholder="Enter contact information here!">
+<br><br>
+
+<button type="submit" py-click="send_order" class="btn btn-warning">SEND ORDER</button>
+
+<br><br>
+<pre type="text" id="FoodOpt"></pre>
+<pre type="text" id="SumF"></pre>
+</div>
+
+<script type="py" src="main.py"></script>
+
+<!-- W3schools.com. HTML input type="checkbox". (n.d.). https://www.w3schools.com/tags/att_input_type_checkbox.asp -->
+</body>
+</html>
