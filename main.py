@@ -19,19 +19,20 @@ def send_order(event):
 
 checkboxes = document.querySelectorAll("input[type=checkbox]") #To match the items
 SelectItems = []
-total = 0 
+total = 0 #To reset it to 0.
 
 for checkbox in checkboxes:
     if checkbox.checked: #For the website to know what options are checked.
       label = document.querySelector(f"label[for='{checkbox.id}']") #To match the id.
 
-      iname = label.textContent.split(' - ')[0]
+      iname = label.textContent.split(' - ')[0] 
 
-      iprice = int(checkbox.value)
+      iprice = int(checkbox.value) #To valculate the summary
 
-      order_items.append(f"{iname} (₱{iprice}.00)")
+      order_items.append(f"{iname} (₱{iprice}.00)") #To display
 
-      total_price += iprice
+      total_price += iprice #To display
 
 strItms = "/n".join(SelectItems) #To make it appear on the price summary.
 display(strItms, target="SumF")
+
